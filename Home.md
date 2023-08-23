@@ -1,7 +1,7 @@
 # NGK（名古屋合同懇親会）運用Wiki
 
 このWikiはNGK（名古屋合同懇親会）を運用するにあたっての実施内容・手順をまとめるものです。
-
+初めて読む方は[NGKの運営について](https://github.com/nagoya-godo-konshinkai/wiki/wiki/NGK%E3%81%AE%E9%81%8B%E5%96%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)を確認してください。
 
 ## リンク集
 
