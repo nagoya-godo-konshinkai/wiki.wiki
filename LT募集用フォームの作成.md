@@ -16,8 +16,7 @@ LTの募集では、あらかじめLTの内容がLTレギュレーションに�
 ![image](https://github.com/nagoya-godo-konshinkai/wiki/assets/42667209/3416d36f-08b8-4057-bf6f-392f7739d612)
 
 # 回答用スプレッドシートに管理者確認用の列を追加する
-LT審査等で使用する列「メールを送付したか」「Discordに参加したか」「connpassのLT一覧に記載したか」を追加します。
-![image](https://github.com/nagoya-godo-konshinkai/wiki/assets/42667209/5a1d7bc7-ed4c-447b-9006-b857cb32b3d8)
+LT審査等で使用する列「審査可否」「メールを送付したか」「Discordに参加したか」「connpassのLT一覧に記載したか」を追加します。
 
 # 作成した回答用スプレッドシートのリンクをNGK管理者に展開する
 ![image](https://github.com/nagoya-godo-konshinkai/wiki/assets/42667209/9d4a12af-282f-4157-94ab-49ccd6f9fb4d)
