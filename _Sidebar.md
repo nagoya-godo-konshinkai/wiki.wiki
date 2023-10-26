@@ -17,8 +17,9 @@
 * [[LT募集文面と告知]]
 
 
-#### スポンサー
+#### 企業スポンサー
 * [[スポンサー やることリスト]]
+* [企業スポンサー募集要項(NGK2024S)](https://github.com/nagoya-godo-konshinkai/ngk2024s/blob/main/docs/sponsors-prospectus.md)
 
 
 #### コミュニティ
